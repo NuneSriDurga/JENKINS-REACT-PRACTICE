@@ -1,0 +1,49 @@
+/* Reset body style */
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f0f6ff; /* soft light blue background */
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Center content */
+.app-container {
+  text-align: center;
+  background: white;
+  padding: 50px 60px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Heading */
+h1 {
+  color: #1e88e5; /* Bright blue */
+  margin-bottom: 15px;
+}
+
+/* Paragraph */
+p {
+  color: #1565c0; /* Deep blue */
+  font-size: 1.1em;
+  margin-bottom: 25px;
+}
+
+/* Button */
+button {
+  background-color: #1e88e5;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 1em;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+  background-color: #1565c0;
+  transform: translateY(-2px);
+}
